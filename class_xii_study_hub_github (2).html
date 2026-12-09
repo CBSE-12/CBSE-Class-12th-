@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class XII Study Hub</title>
+<style>
+:root{--navy:#15345b;--blue:#245b9b;--ink:#1e293b;--muted:#64748b;--line:#e5eaf1;--bg:#f4f7fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,Arial,sans-serif;color:var(--ink)}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.top{max-width:1060px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:17px}
+.brand{font-weight:750;color:var(--navy);font-size:17px;letter-spacing:.1px}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-top:3px;letter-spacing:.2px}
+nav{font-size:13px;color:#52647b}
+nav span{margin-left:22px}
+main{max-width:1000px;margin:34px auto;padding:0 22px}
+.crumb{font-size:12px;color:#8290a3;margin-bottom:18px}
+.intro{margin-bottom:23px}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.1px;color:var(--blue);font-weight:800}
+h1{font-size:30px;line-height:1.2;margin:9px 0 7px;color:#172d4b}
+.lead{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:22px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 5px 18px #19365a0a}
+.panel-head{padding:17px 19px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.panel-head strong{font-size:14px;color:#263d5c}
+.pill{font-size:10px;color:#246044;background:#e9f6ef;padding:6px 9px;border-radius:20px;font-weight:700}
+.video{width:100%;aspect-ratio:16/9;background:#0d1726}
+.video iframe{display:block;width:100%;height:100%;border:0}
+.video-info{padding:19px 20px 21px}
+.video-info h2{font-size:18px;margin:0 0 8px;color:#1b3558}
+.video-info p{font-size:13px;line-height:1.55;color:var(--muted);margin:0}
+.meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:11px;color:#718096}
+.side{padding:19px}
+.side h3{font-size:14px;margin:0 0 14px;color:#263d5c}
+.item{padding:12px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:0}
+.item b{display:block;font-size:12px;color:#344b68;margin-bottom:4px}
+.item span{font-size:11px;color:#7a899d}
+footer{text-align:center;color:#9aa5b4;font-size:11px;padding:28px 15px}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.side{display:none}nav span{margin-left:10px}.top{padding:15px 16px}main{margin:25px auto;padding:0 15px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="logo">
+      <div class="mark">12</div>
+      <div class="brand">Class XII Study Hub<small>Learning resources · Senior secondary</small></div>
+    </div>
+    <nav><span>Home</span><span>Study Material</span><span>Video Lessons</span></nav>
+  </div>
+</header>
+<main>
+  <div class="crumb">Home&nbsp; / &nbsp;Video Lessons&nbsp; / &nbsp;Featured</div>
+  <section class="intro">
+    <div class="eyebrow">Video learning</div>
+    <h1>Featured video lesson</h1>
+    <p class="lead">A selected video resource for your Class XII study session.</p>
+  </section>
+  <div class="layout">
+    <article class="panel">
+      <div class="panel-head">
+        <strong>Recommended for Class XII</strong>
+        <span class="pill">FEATURED</span>
+      </div>
+      <div class="video">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1&controls=1&rel=0"
+          title="Featured video lesson"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+      <div class="video-info">
+        <h2>Important video resource</h2>
+        <p>Watch the featured lesson below. The video begins automatically when the page loads.</p>
+        <div class="meta"><span>Class: XII</span><span>Format: Video</span><span>Online resource</span></div>
+      </div>
+    </article>
+    <aside class="panel side">
+      <h3>Study resources</h3>
+      <div class="item"><b>Video lessons</b><span>Topic-wise learning videos</span></div>
+      <div class="item"><b>Revision material</b><span>Quick revision resources</span></div>
+      <div class="item"><b>Practice</b><span>Questions for self-assessment</span></div>
+    </aside>
+  </div>
+</main>
+<footer>Class XII Study Hub</footer>
+</body>
+</html>
